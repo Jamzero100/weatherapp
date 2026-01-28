@@ -51,7 +51,7 @@ def format_report_md(data: dict) -> str:
 
 
 def main():
-    st.title("Simple Weather Reporter")
+    st.title("Basic Weather Reporter")
     api_key = os.environ.get("OPENWEATHER_API_KEY")
     if not api_key:
         st.warning("Set the OPENWEATHER_API_KEY environment variable for API access.")
