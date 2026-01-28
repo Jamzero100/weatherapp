@@ -6,7 +6,7 @@ from datetime import datetime
 # Load environment variables from a .env file if present
 load_dotenv()
 
-API_URL = "https://api.openweathermap.org/data/2.5/forecast"
+API_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 
 def get_api_key():
